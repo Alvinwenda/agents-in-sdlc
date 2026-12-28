@@ -1,18 +1,18 @@
 ---
 title: "Lección 1 - Crear en el área de trabajo"
-description: "Crea el Space Quiz en VS Code, previsualízalo en el explorador integrado y perfecciona un elemento seleccionado."
+description: "Crea el Space Quiz en VS Code, previsualízalo en el navegador integrado y perfecciona un elemento seleccionado."
 authors:
   - jamesmontemagno
 lastUpdated: 2026-09-28
 ---
 
-Mantén juntos el editor, el chat, los archivos y la vista previa. Crearás el cuestionario, lo probarás en el explorador integrado y, después, enviarás un elemento concreto directamente al chat para realizar un cambio acotado.
+Mantén juntos el editor, el chat, los archivos y la vista previa. Crearás el cuestionario, lo probarás en el navegador integrado y, después, enviarás un elemento concreto directamente al chat para realizar un cambio acotado.
 
 En esta lección:
 
 - crearás el cuestionario en un único `index.html`.
-- previsualizarás el cuestionario en el explorador integrado.
-- seleccionarás un elemento en el explorador y lo perfeccionarás.
+- previsualizarás el cuestionario en el navegador integrado.
+- seleccionarás un elemento en el navegador y lo perfeccionarás.
 
 ## Crea el cuestionario
 
@@ -23,14 +23,14 @@ Create a colorful, accessible space exploration quiz with 10 questions in a sing
 ```
 
 1. Revisa el archivo generado en el editor.
-2. Abre el explorador integrado y responde a varias preguntas.
+2. Abre el navegador integrado y responde a varias preguntas.
 3. Abre **Source Control** en cualquier momento para ver los archivos modificados y las diferencias.
 
 ## Selecciona un elemento y perfecciónalo
 
-El explorador integrado puede enviar un elemento concreto directamente al chat, así que no tienes que describir a qué botón te refieres.
+El navegador integrado puede enviar un elemento concreto directamente al chat, así que no tienes que describir a qué botón te refieres.
 
-1. Con el cuestionario abierto en el explorador integrado, inicia la selección de un elemento desde la barra de herramientas del explorador.
+1. Con el cuestionario abierto en el navegador integrado, inicia la selección de un elemento desde la barra de herramientas del navegador.
 2. Selecciona los botones de respuesta para adjuntar ese elemento al siguiente mensaje de chat.
 3. Envía el siguiente prompt y observa cómo se vuelve a cargar la vista previa:
 

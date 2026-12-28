@@ -20,7 +20,7 @@ En Copilot CLI, `/init` funciona sin texto adicional; también puedes añadir in
 
 1. Ejecuta `/init create simple rules for the project` en la sesión.
 2. Revisa el archivo de instrucciones generado antes de aceptarlo.
-3. Conserva solo las directrices que correspondan a este proyecto: un único archivo, sin dependencias, accesible y probado en el explorador.
+3. Conserva solo las directrices que correspondan a este proyecto: un único archivo, sin dependencias, accesible y probado en el navegador.
 
 > [!IMPORTANT]
 > **El orden importa**

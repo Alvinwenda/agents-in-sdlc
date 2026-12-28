@@ -11,7 +11,7 @@ Pide todo el proyecto en una única solicitud detallada, revisa lo que propone e
 En esta lección:
 
 - crearás un cuestionario sin dependencias en `index.html`.
-- abrirás el cuestionario en un explorador desde la sesión.
+- abrirás el cuestionario en un navegador desde la sesión.
 - realizarás un cambio concreto y lo comprobarás.
 
 ## Crea el cuestionario
@@ -23,7 +23,7 @@ Create a space exploration quiz with 10 questions, a progress bar, score counter
 ```
 
 1. Lee el plan propuesto y aprueba los cambios en los archivos.
-2. Abre `index.html` en un explorador y responde a unas cuantas preguntas. Para abrirlo desde la sesión, ejecuta `!open index.html` en macOS, `!start index.html` en Windows o `!xdg-open index.html` en Linux.
+2. Abre `index.html` en un navegador y responde a unas cuantas preguntas. Para abrirlo desde la sesión, ejecuta `!open index.html` en macOS, `!start index.html` en Windows o `!xdg-open index.html` en Linux.
 
 ## Realiza un cambio pequeño y compruébalo
 
@@ -33,7 +33,7 @@ Pide un ajuste concreto para ver cómo se comporta una solicitud acotada:
 The results screen feels flat. Give it a stronger sense of arrival: animate the score counting up and make the emoji reaction larger. Change nothing else.
 ```
 
-1. Vuelve a cargar la página en el explorador y responde a todas las preguntas hasta el final.
+1. Vuelve a cargar la página en el navegador y responde a todas las preguntas hasta el final.
 2. Observa que todavía no hay nada en Git, así que no hay ninguna versión con la que comparar las diferencias. Eso cambiará cuando publiques el proyecto.
 
 ## Resumen y pasos siguientes

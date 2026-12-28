@@ -20,7 +20,7 @@ Incluye un prompt después de `/init`. Si envías el comando sin texto adicional
 
 1. Ejecuta `/init create simple rules for the project` en la sesión de la aplicación.
 2. Revisa el archivo de instrucciones del agente generado antes de aceptarlo.
-3. Redúcelo a directrices que reflejen este proyecto: un único archivo, sin dependencias, accesible y probado en el explorador.
+3. Redúcelo a directrices que reflejen este proyecto: un único archivo, sin dependencias, accesible y probado en el navegador.
 
 > [!IMPORTANT]
 > **¿Por qué después de perfeccionarlo?**

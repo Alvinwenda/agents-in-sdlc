@@ -13,8 +13,8 @@ Has dirigido a un agente por un flujo de trabajo de desarrollo completo, desde u
 Has:
 
 - creado un proyecto local en modo Interactive.
-- creado y perfeccionado un cuestionario con información del explorador en tiempo real.
-- inspeccionado los detalles de la sesión y ejecutado una prueba de humo en el explorador.
+- creado y perfeccionado un cuestionario con información del navegador en tiempo real.
+- inspeccionado los detalles de la sesión y ejecutado una prueba de humo en el navegador.
 - recogido las reglas del proyecto con `/init`.
 - publicado el proyecto como repositorio de GitHub.
 - creado un backlog bien delimitado.

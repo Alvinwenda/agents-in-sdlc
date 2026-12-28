@@ -27,7 +27,7 @@ Review the space quiz and suggest three focused feature ideas. Use the GitHub to
 1. Abre la vista **GitHub** en la barra de actividad e inspecciona las nuevas incidencias.
 2. Elige una incidencia y selecciona el botón **+** en Copilot Chat para iniciar una nueva sesión para ella.
 3. Utiliza el modo Agent para implementar la incidencia mientras la sesión original sigue disponible para comparar.
-4. Ejecuta la prueba de humo del explorador integrado de la [lección 3][lesson-3] antes de crear una solicitud de incorporación de cambios.
+4. Ejecuta la prueba de humo del navegador integrado de la [lección 3][lesson-3] antes de crear una solicitud de incorporación de cambios.
 
 ## Resumen y pasos siguientes
 

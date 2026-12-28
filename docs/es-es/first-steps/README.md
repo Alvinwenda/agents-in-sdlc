@@ -25,7 +25,7 @@ Aprende el ciclo de trabajo centrado en la terminal: crea y revisa las diferenci
 
 ### [Primeros pasos con Visual Studio Code][vscode]
 
-Utiliza el ciclo de trabajo del editor: crea en un área de trabajo, perfecciona elementos desde el explorador integrado, inspecciona el contexto, prueba antes de que Git escriba, planifica antes de editar y deja que las herramientas de GitHub gestionen incidencias, solicitudes de incorporación de cambios y sesiones en la nube sin salir de VS Code.
+Utiliza el ciclo de trabajo del editor: crea en un área de trabajo, perfecciona elementos desde el navegador integrado, inspecciona el contexto, prueba antes de que Git escriba, planifica antes de editar y deja que las herramientas de GitHub gestionen incidencias, solicitudes de incorporación de cambios y sesiones en la nube sin salir de VS Code.
 
 [james]: https://github.com/jamesmontemagno
 [source-lab]: https://github.com/jamesmontemagno/first-steps-with-github-copilot

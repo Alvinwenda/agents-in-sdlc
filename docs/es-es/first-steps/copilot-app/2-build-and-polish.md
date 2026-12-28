@@ -1,17 +1,17 @@
 ---
 title: "Lección 2 - Crear y perfeccionar el cuestionario"
-description: "Crea un Space Quiz en un solo archivo y perfecciónalo con el explorador integrado y el selector de elementos."
+description: "Crea un Space Quiz en un solo archivo y perfecciónalo con el navegador integrado y el selector de elementos."
 authors:
   - jamesmontemagno
 lastUpdated: 2026-09-28
 ---
 
-Utiliza un único prompt detallado para crear el Space Quiz, comprueba su comportamiento en el explorador integrado y realiza un ajuste visual con el selector de elementos.
+Utiliza un único prompt detallado para crear el Space Quiz, comprueba su comportamiento en el navegador integrado y realiza un ajuste visual con el selector de elementos.
 
 En esta lección:
 
 - crearás un cuestionario sin dependencias en `index.html`.
-- probarás el cuestionario en el explorador integrado.
+- probarás el cuestionario en el navegador integrado.
 - inspeccionarás el código generado.
 - perfeccionarás un elemento seleccionado sin perder la accesibilidad.
 
@@ -33,11 +33,11 @@ Cuando el agente termine, responde a varias preguntas y confirma que:
 
 ## Inspecciona el código generado
 
-Contrae la barra lateral izquierda y el panel del explorador de la derecha y, después, revisa `index.html` en el área de código ampliada. Observa cómo HTML, CSS y JavaScript funcionan juntos en un único archivo. Restaura ambos paneles cuando termines.
+Contrae la barra lateral izquierda y el panel del navegador de la derecha y, después, revisa `index.html` en el área de código ampliada. Observa cómo HTML, CSS y JavaScript funcionan juntos en un único archivo. Restaura ambos paneles cuando termines.
 
 ## Perfecciona con el selector de elementos
 
-1. Selecciona el selector de elementos en la barra de herramientas del explorador.
+1. Selecciona el selector de elementos en la barra de herramientas del navegador.
 2. Selecciona el encabezado del cuestionario o el área de respuestas.
 3. Envía el siguiente prompt:
 
@@ -45,7 +45,7 @@ Contrae la barra lateral izquierda y el panel del explorador de la derecha y, de
    Make the selected element feel more like a mission-control display. Keep it accessible and preserve the existing light and dark themes.
    ```
 
-4. Observa cómo se actualiza el explorador integrado y comprueba el cambio.
+4. Observa cómo se actualiza el navegador integrado y comprueba el cambio.
 
 ## Ajustes opcionales
 

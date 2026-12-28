@@ -1,18 +1,18 @@
 ---
 title: "Lección 3 - Inspeccionar la sesión y probar el cuestionario"
-description: "Revisa los detalles del proyecto y del uso de la sesión y, después, ejecuta una prueba de humo en el explorador antes de que Git escriba nada."
+description: "Revisa los detalles del proyecto y del uso de la sesión y, después, ejecuta una prueba de humo en el navegador antes de que Git escriba nada."
 authors:
   - jamesmontemagno
 lastUpdated: 2026-10-12
 ---
 
-Ahora que la sesión ha realizado trabajo real, ya hay algo que inspeccionar. Confirma sobre qué está trabajando el agente y, después, deja que maneje el cuestionario en el explorador integrado e informe de lo que ha ocurrido realmente, no de lo que pretendía hacer.
+Ahora que la sesión ha realizado trabajo real, ya hay algo que inspeccionar. Confirma sobre qué está trabajando el agente y, después, deja que maneje el cuestionario en el navegador integrado e informe de lo que ha ocurrido realmente, no de lo que pretendía hacer.
 
 En esta lección:
 
 - revisarás el proyecto y los controles de la sesión en el menú del título.
 - comprobarás el plan, el uso de la sesión, los tokens y el contexto en el menú de uso.
-- ejecutarás una prueba de humo en el explorador y corregirás los fallos.
+- ejecutarás una prueba de humo en el navegador y corregirás los fallos.
 
 ## Revisa los detalles del proyecto
 
@@ -48,13 +48,13 @@ Comprueba **Context** a medida que crece la sesión. Cuando se llena, al agente 
 
 ## Prueba antes de que Git escriba nada
 
-El explorador integrado es un explorador real, así que el agente puede manejar el cuestionario y comprobar su comportamiento. Envía el siguiente prompt:
+El navegador integrado es un navegador real, así que el agente puede manejar el cuestionario y comprobar su comportamiento. Envía el siguiente prompt:
 
 ```plaintext
 Run a browser-level smoke test for the quiz in the integrated browser. Check keyboard navigation, score updates, correct and incorrect feedback, and the results screen. Fix any failures, then report what passed.
 ```
 
-1. Observa el explorador integrado mientras el agente recorre las preguntas.
+1. Observa el navegador integrado mientras el agente recorre las preguntas.
 2. Si algo falla, deja que el agente lo corrija y vuelva a ejecutar la prueba hasta que todo pase.
 3. Continúa solo cuando la creación del proyecto y las pruebas se hayan completado correctamente.
 
@@ -62,6 +62,6 @@ Todavía no se ha escrito nada en Git. En la siguiente lección ejecutarás `/in
 
 ## Resumen y pasos siguientes
 
-Has confirmado los detalles del proyecto y del uso de la sesión y, después, has comprobado el cuestionario con una prueba de humo en el explorador. Continúa con la [lección 4: Recoger las instrucciones del proyecto][next-lesson].
+Has confirmado los detalles del proyecto y del uso de la sesión y, después, has comprobado el cuestionario con una prueba de humo en el navegador. Continúa con la [lección 4: Recoger las instrucciones del proyecto][next-lesson].
 
 [next-lesson]: ../4-project-instructions/

@@ -49,7 +49,7 @@ Cuando el agente informe del resultado, no te conformes con su palabra.
 
 1. Abre el panel desplegable de la derecha y selecciona la pestaña **Changes**.
 2. Lee las diferencias de cada archivo que haya modificado la sesión.
-3. Prueba la funcionalidad en el explorador integrado y confirma que cumple los criterios de aceptación de la incidencia.
+3. Prueba la funcionalidad en el navegador integrado y confirma que cumple los criterios de aceptación de la incidencia.
 
 ![Ilustración de la sesión de la aplicación Copilot con la pestaña Changes abierta en el panel desplegable de la derecha. Muestra un archivo modificado, index.html, con 142 líneas añadidas y 8 eliminadas, y las líneas de diferencias junto a la conversación de la sesión.](../../../_images/first-steps-app-changes-tab.svg)
 

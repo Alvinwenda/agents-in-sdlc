@@ -11,14 +11,14 @@ Esta lección es opcional y merece la pena dejarla para cuando te resulte natura
 En esta lección:
 
 - harás que una sesión en curso esté disponible de forma remota.
-- seguirás la sesión desde el explorador o la aplicación móvil GitHub Copilot.
+- seguirás la sesión desde el navegador o la aplicación móvil GitHub Copilot.
 - revisarás los cambios resultantes como los de cualquier otra solicitud de incorporación de cambios.
 
 ## Continúa una sesión de forma remota
 
 1. Abre una sesión que tenga trabajo en curso.
 2. Ejecuta `/remote` para que esa sesión esté disponible de forma remota.
-3. Abre en el explorador el enlace que devuelve o accede a la sesión desde la aplicación móvil GitHub Copilot.
+3. Abre en el navegador el enlace que devuelve o accede a la sesión desde la aplicación móvil GitHub Copilot.
 4. Sigue su progreso desde allí y revisa los cambios exactamente como lo harías con cualquier otra solicitud de incorporación de cambios.
 
 > [!NOTE]
